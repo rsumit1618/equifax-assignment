@@ -46,14 +46,15 @@ The primary objective of this POC is to demonstrate an enterprise-grade user onb
 
 ## 📸 4. Visual UI Gallery
 
-<div align="center">
-
-<img src="docs/screenshots/media_1787294896415.jpg" width="210" alt="Login Screen"/>
-<img src="docs/screenshots/media_1787294896380.jpg" width="210" alt="Personal Information"/>
-<img src="docs/screenshots/media_1787294896376.jpg" width="210" alt="Searchable Dropdown"/>
-<img src="docs/screenshots/media_1787294896381.jpg" width="210" alt="Credentials & Checklist"/>
-
-</div>
+<p align="center">
+  <img src="docs/screenshots/media_1787294896415.jpg" width="160" alt="Login Screen" />
+  &nbsp;
+  <img src="docs/screenshots/media_1787294896380.jpg" width="160" alt="Personal Info" />
+  &nbsp;
+  <img src="docs/screenshots/media_1787294896376.jpg" width="160" alt="Searchable Dropdown" />
+  &nbsp;
+  <img src="docs/screenshots/media_1787294896381.jpg" width="160" alt="Credentials" />
+</p>
 
 ---
 
