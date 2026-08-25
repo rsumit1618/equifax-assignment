@@ -1,4 +1,4 @@
-# User Registration & Login POC — Technical Specification & Implementation Guide
+# User Registration & Login POC — Equifax Assignment
 
 [![Flutter Version](https://img.shields.io/badge/Flutter-3.44.4-blue.svg)](https://flutter.dev)
 [![Dart Version](https://img.shields.io/badge/Dart-3.12.2-blue.svg)](https://dart.dev)
@@ -20,15 +20,15 @@ The full official **Technical Specification Document (PDF)** for this POC is inc
 
 ---
 
-## 📅 2. Project Timeline & Milestones
+## ⏱️ 2. Development Timeline & Effort Allocation
 
-| Milestone | Date | Status / Scope |
+| Phase / Milestone | Estimated Time | Scope / Deliverables |
 |---|---|---|
-| 🚀 **POC Kickoff** | **21 Aug** | Project initial setup, Clean Architecture scaffolding & GoRouter setup |
-| 🛠️ **Development Period** | **21 – 25 Aug** | 5-step wizard, validation rules, state management & storage *(weekend excluded)* |
-| 🧪 **Buffer & Review Prep** | **26 – 27 Aug** | Code refactoring ($\le 150$ lines/file), unit testing & static analysis audit |
-| 📦 **Final POC Submission** | **28 Aug** | Release build preparation & final repository documentation |
-| 💬 **Final Review & Discussion** | **28 Aug, 4:00 PM** | Technical review, architecture discussion & live demonstration |
+| 🚀 **POC Kickoff** | **Day 1 (4 Hours)** | Project initial setup, Clean Architecture scaffolding & GoRouter setup |
+| 🛠️ **Core Development** | **Days 1 – 3 (17 Hours)** | 5-step wizard screens, validation rules, state management & storage |
+| 🧪 **Refactoring & Review Prep** | **Day 4 (7 Hours)** | Code modularization ($\le 150$ lines/file target), unit tests & static analysis |
+| 📦 **Final Submission & Review** | **Day 5 (8 Hours)** | Release build preparation, documentation & live technical demonstration |
+| ⏱️ **Total Project Effort** | **~36 Hours (5 Days)** | Complete end-to-end implementation |
 
 ---
 
@@ -44,21 +44,16 @@ The primary objective of this POC is to demonstrate an enterprise-grade user onb
 
 ---
 
-## 📸 4. Visual UI Screenshots Gallery
+## 📸 4. Visual UI Gallery
 
-````carousel
-![Login Screen](file:///C:/Users/rsumi/.gemini/antigravity/brain/5e7abf7e-65ea-4c3a-8506-b3745ae44827/.user_uploaded/media_1787294896415.jpg)
-<!-- slide -->
-![Step 1: Personal Information](file:///C:/Users/rsumi/.gemini/antigravity/brain/5e7abf7e-65ea-4c3a-8506-b3745ae44827/.user_uploaded/media_1787294896380.jpg)
-<!-- slide -->
-![Step 2: Searchable Institution Dropdown](file:///C:/Users/rsumi/.gemini/antigravity/brain/5e7abf7e-65ea-4c3a-8506-b3745ae44827/.user_uploaded/media_1787294896376.jpg)
-<!-- slide -->
-![Step 4: Credentials & Password Checklist](file:///C:/Users/rsumi/.gemini/antigravity/brain/5e7abf7e-65ea-4c3a-8506-b3745ae44827/.user_uploaded/media_1787294896381.jpg)
-````
+<div align="center">
 
-| Login Screen | Personal Info (Step 1) | Searchable Dropdown | Credentials (Step 4) |
-|:---:|:---:|:---:|:---:|
-| <img src="docs/screenshots/media_1787294896415.jpg" width="200"/> | <img src="docs/screenshots/media_1787294896380.jpg" width="200"/> | <img src="docs/screenshots/media_1787294896376.jpg" width="200"/> | <img src="docs/screenshots/media_1787294896381.jpg" width="200"/> |
+<img src="docs/screenshots/media_1787294896415.jpg" width="210" alt="Login Screen"/>
+<img src="docs/screenshots/media_1787294896380.jpg" width="210" alt="Personal Information"/>
+<img src="docs/screenshots/media_1787294896376.jpg" width="210" alt="Searchable Dropdown"/>
+<img src="docs/screenshots/media_1787294896381.jpg" width="210" alt="Credentials & Checklist"/>
+
+</div>
 
 ---
 
